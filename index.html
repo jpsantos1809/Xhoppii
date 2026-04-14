@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="xhopiicss.css">
+    <title>Xhopii.com.br</title>
+</head>
+<body>
+    <header id="header">
+        <div class="container_topo">
+            <img src="logo.png" alt="Logo">
+            <h1>Xhopii</h1>
+            <button id="btn-sair">Sair</button>
+        </div>
+    </header>
+    
+    <nav id="menu">
+        <p class="menu_item" onclick="window.location.href='../index.html'">Home</p>
+        <p class="menu_item" onclick="window.location.href='../cadastro-cliente.html'">Cadastro Cliente</p>
+        <p class="menu_item" onclick="window.location.href='../cadastro-funcionario.html'">Cadastro Funcionário</p>
+        <p class="menu_item" onclick="window.location.href='../cadastro-produto.html'">Cadastro Produto</p>
+        <p class="menu_item">Ver Clientes</p>
+        <p class="menu_item">Ver Funcionários</p>
+        <p class="menu_item">Ver Produtos</p>
+        <p class="menu_item" onclick="window.location.href='../cadastro-cupom.html'">Cadastro Cupom</p>
+</nav>
+
+
+<main class="produto_container">
+        <div class="galeria">
+            <div id="miniaturas">
+                <img src="produto1.png" alt="Preta">
+                <img src="produto2.png" alt="Azul">
+                <img src="produto3.png" alt="Verde">
+                <img src="produto4.png" alt="Cinza">
+                <img src="produto5.png" alt="Rosa">
+            </div>
+            <div id="foto_principal">
+                <img src="produto1.png" alt="Camisa Selecionada">
+            </div>
+        </div>
+
+        <div id="infoproduto">
+            <h1 class="titulo_produto">Camisa Desenvolvedor Front-End CSS</h1>
+            <div class="bloco_preco">
+                <h2 class="preco">R$56,90</h2>
+            </div>
+            
+            <p class="texto_cinza">171 peças disponíveis</p>
+            
+            <div class="secao_opcoes">
+                <p>Modelos:</p>
+                <div class="botoes_wrap">
+                    <button>Preto</button> <button>Azul</button> <button>Verde</button> <button>Cinza</button> <button>Rosa</button>
+                </div>
+            </div>
+
+            <div class="secao_opcoes">
+                <p>Tamanhos:</p>
+                <div class="botoes_wrap">
+                    <button class="btn_quadrado">P</button>
+                    <button class="btn_quadrado">M</button>
+                    <button class="btn_quadrado">G</button>
+                    <button class="btn_quadrado">GG</button>
+                </div>
+            </div>
+            
+            <p class="selecionado">Tamanho Selecionado: P</p>
+            
+            <button id="btn_comprar">Comprar Agora</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Funcionário - Xhopii</title>
+    <link rel="stylesheet" href="xhopiicss.css">
+</head>
+<body class="body-cinza">
+    <header id="header">
+        <div class="container_topo">
+            <img src="logo.png" alt="Logo">
+            <h1>Xhopii</h1>
+            <button id="btn-sair">Sair</button>
+        </div>
+    </header>
+
+    <nav id="menu">
+        <p class="menu_item" onclick="window.location.href='../index.html'">Home</p>
+        <p class="menu_item" onclick="window.location.href='cadastro-cliente.html'">Cadastro Cliente</p>
+        <p class="menu_item">Cadastro Funcionário</p>
+        <p class="menu_item" onclick="window.location.href='cadastro-produto.html'">Cadastro Produto</p>
+        <p class="menu_item">Ver Clientes</p>
+        <p class="menu_item">Ver Funcionários</p>
+        <p class="menu_item">Ver Produtos</p>
+    </nav>
+
+    <main class="main-formulario">
+        <div class="card-formulario">
+            <h2 class="titulo-form">Cadastrar Produto</h2>
+            
+            <form id="form-cadastro-func">
+                <input type="text" placeholder="Nome" class="input-form" required>
+                <input type="text" placeholder="Fabricante" class="input-form" required>
+                <input type="text" placeholder="Descrição" class="input-form" required>
+                
+                <input type="number" placeholder="Valor" class="input-form" required>
+                <input type="number" placeholder="Quantidade" class="input-form" required>
+                
+                <div class="upload-secao">
+                    <p>Selecionar foto do produto:</p>
+                    <div class="upload-controles">
+                        <label for="foto-func" class="btn-arquivo">Escolher arquivo</label>
+                        <input type="file" id="foto-func" style="display:none">
+                        <span id="nome-arquivo-func">Nenhum arquivo escolhido</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-cadastrar">CADASTRAR</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer-simples">
+        <p>© 2026 Xhopii. Todos os direitos acadêmicos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
